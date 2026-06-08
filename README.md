@@ -14,6 +14,7 @@ namcoc71.zip
 
 Known issues:
 
+Textures corruption in xenia, not present on real hardware.
 Slow down in the cave midway section when transitioning from day to night.
 HUD elements in the second attract are not correct.
 
